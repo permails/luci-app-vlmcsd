@@ -10,7 +10,7 @@ LUCI_TITLE:=LuCI support for Vlmcsd KMS Server
 LUCI_DEPENDS:=+vlmcsd
 LUCI_PKGMAINTAINER:=permails <logo@permails.com>
 
-PKG_VERSION:=1.26.9
+PKG_VERSION:=1.26.12
 PKG_RELEASE:=1
 PKG_MAINTAINER:=permails <logo@permails.com>
 
