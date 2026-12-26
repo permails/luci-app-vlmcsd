@@ -20,7 +20,6 @@ start_service() {
 	config_get lcid config lcid 1033
 	config_get activation_interval config activation_interval "2h"
 	config_get renewal_interval config renewal_interval "7d"
-	config_get_bool log_enabled config log_enabled 0
 	config_get_bool log_verbose config log_verbose 0
 
 	procd_open_instance "vlmcsd"
@@ -35,17 +34,11 @@ start_service() {
 	[ -n "$activation_interval" ] && procd_append_param command -A "$activation_interval"
 	[ -n "$renewal_interval" ] && procd_append_param command -R "$renewal_interval"
 	
-	# Logging
-	if [ "$log_enabled" -eq 1 ]; then
-		touch /var/log/vlmcsd.log
-		chmod 666 /var/log/vlmcsd.log
-		procd_append_param command -l /var/log/vlmcsd.log
-		[ "$log_verbose" -eq 1 ] && procd_append_param command -v
-	else
-		procd_append_param command -e
-		procd_set_param stdout 1
-		procd_set_param stderr 1
-	fi
+	# Logging (always enabled)
+	touch /var/log/vlmcsd.log
+	chmod 644 /var/log/vlmcsd.log
+	procd_append_param command -l /var/log/vlmcsd.log
+	[ "$log_verbose" -eq 1 ] && procd_append_param command -v
 
 	# Fallback to load ini file if user modified it manually
 	if [ -s /etc/vlmcsd.ini ]; then

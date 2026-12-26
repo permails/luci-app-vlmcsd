@@ -1,9 +1,9 @@
 {
 	"luci-app-vlmcsd": {
-		"description": "Grant UCI access for luci-app-vlmcsd",
+		"description": "Grant UCI and log access for luci-app-vlmcsd",
 		"read": {
 			"file": {
-				"/etc/vlmcsd.ini": [ "read" ]
+				"/var/log/vlmcsd.log": [ "read" ]
 			},
 			"ubus": {
 				"service": [ "list" ]
@@ -12,7 +12,7 @@
 		},
 		"write": {
 			"file": {
-				"/etc/vlmcsd.ini": [ "write" ]
+				"/var/log/vlmcsd.log": [ "write" ]
 			},
 			"uci": [ "vlmcsd" ]
 		}

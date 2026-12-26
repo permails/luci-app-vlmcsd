@@ -1,77 +1,43 @@
 msgid ""
-msgstr "Content-Type: text/plain; charset=UTF-8"
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:53
-msgid "Allow automatic activation"
+msgid "%d lines"
 msgstr ""
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:54
-msgid "Allow connection from Internet"
+msgid "Action failed: %s"
 msgstr ""
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:44
-msgid "Collecting data…"
+msgid "Activate"
 msgstr ""
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:50
-msgid "Configuration File"
+msgid "Activation Commands"
 msgstr ""
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:50
-msgid "Edit the content of the /etc/vlmcsd.ini file."
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:52
-msgid "Enable KMS Server"
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:49
-msgid "General Settings"
-msgstr ""
-
-#: applications/luci-app-vlmcsd/root/usr/share/rpcd/acl.d/luci-app-vlmcsd.json:3
-msgid "Grant UCI access for luci-app-vlmcsd"
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:24
-msgid "NOT RUNNING"
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:24
-msgid "RUNNING"
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:58
-msgid ""
-"This is the content of the file '/etc/vlmcsd.ini', you can edit it here, "
-"usually no modification is needed."
-msgstr ""
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:23
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:30
-#: applications/luci-app-vlmcsd/root/usr/share/luci/menu.d/luci-app-vlmcsd.json:3
-msgid "KMS Server"
-msgstr ""
-
-msgid "Automatically add DNS SRV record to dnsmasq."
-msgstr ""
-
-msgid "Advanced Settings"
+msgid "Activation Interval"
 msgstr ""
 
 msgid "Activation Log"
 msgstr ""
 
-msgid "Listen Port"
+msgid "Activation log cleared."
 msgstr ""
 
-msgid "Language / Region (LCID)"
+msgid "Active"
 msgstr ""
 
-msgid "Set the culture language for generated ePIDs."
+msgid "Allow TCP connections from the WAN interface."
 msgstr ""
 
-msgid "English - US (1033)"
+msgid "Auto-Activation"
+msgstr ""
+
+msgid "Bottom"
+msgstr ""
+
+msgid "Check Office activation status."
+msgstr ""
+
+msgid "Check license status and expiration."
 msgstr ""
 
 msgid "Chinese - Simplified (2052)"
@@ -80,39 +46,233 @@ msgstr ""
 msgid "Chinese - Traditional (1028)"
 msgstr ""
 
+msgid "Clear Log"
+msgstr ""
+
+msgid "Copied to clipboard."
+msgstr ""
+
+msgid "Copy Command"
+msgstr ""
+
+msgid "Copy failed. Please copy manually."
+msgstr ""
+
+msgid "DNS SRV published"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Disabling WAN access..."
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Enabling WAN access..."
+msgstr ""
+
+msgid "English - US (1033)"
+msgstr ""
+
+msgid "Expected a positive duration such as 2h or 120m."
+msgstr ""
+
+msgid "Expected a positive duration such as 7d or 168h."
+msgstr ""
+
+msgid "Exposed"
+msgstr ""
+
+msgid "Failed to clear log: %s"
+msgstr ""
+
+msgid "Failed to read log: %s"
+msgstr ""
+
+msgid "Filter log..."
+msgstr ""
+
+msgid "Firewall rule"
+msgstr ""
+
+msgid "Grant UCI and log access for luci-app-vlmcsd"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "KMS Server"
+msgstr ""
+
+msgid "KMS Server is enabled but not running."
+msgstr ""
+
+msgid "KMS Server is running on port %s with WAN access enabled."
+msgstr ""
+
+msgid "KMS Server is running on port %s."
+msgstr ""
+
+msgid "KMS Server is stopped."
+msgstr ""
+
+msgid "KMS Server restarted."
+msgstr ""
+
+msgid "KMS Server started."
+msgstr ""
+
+msgid "KMS Server stopped."
+msgstr ""
+
+msgid "Key Management Service activation server."
+msgstr ""
+
+msgid "LAN only"
+msgstr ""
+
+msgid "Listen Port"
+msgstr ""
+
+msgid "Listener port, LAN auto-activation, and firewall exposure."
+msgstr ""
+
+msgid "Locale (LCID)"
+msgstr ""
+
+msgid "Locale identifier for generated ePID values."
+msgstr ""
+
+msgid "Locate Office path and activate automatically."
+msgstr ""
+
+msgid "Manual client setup"
+msgstr ""
+
 msgid "Max Workers"
 msgstr ""
 
-msgid "Maximum number of concurrent workers."
+msgid "Maximum concurrent worker processes."
 msgstr ""
 
-msgid "Activation Interval"
-msgstr ""
-
-msgid "How often unactivated clients should retry."
-msgstr ""
-
-msgid "Renewal Interval"
-msgstr ""
-
-msgid "How often activated clients should renew."
-msgstr ""
-
-msgid "Enable Logging"
-msgstr ""
-
-msgid "Write activation logs to /var/log/vlmcsd.log"
-msgstr ""
-
-msgid "Verbose Log"
-msgstr ""
-
-msgid "Include detailed activation information in logs."
+msgid "Network & Access"
 msgstr ""
 
 msgid "No log data available."
 msgstr ""
 
-msgid "Clear Log"
+msgid "No matching log entries."
 msgstr ""
 
+msgid "Overview"
+msgstr ""
+
+msgid "Office"
+msgstr ""
+
+msgid "Port: %s"
+msgstr ""
+
+msgid "Protocol locale, concurrency, and client retry intervals."
+msgstr ""
+
+msgid "Publish _vlmcs._tcp.lan SRV record via dnsmasq."
+msgstr ""
+
+msgid "Range: 1-65535. Default: 1688."
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Renewal Interval"
+msgstr ""
+
+msgid "Renewal interval for activated clients, e.g. 7d."
+msgstr ""
+
+msgid "Restart"
+msgstr ""
+
+msgid "Restarting KMS Server..."
+msgstr ""
+
+msgid "Retry interval for unactivated clients, e.g. 2h."
+msgstr ""
+
+msgid "Run in Admin CMD"
+msgstr ""
+
+msgid "Running"
+msgstr ""
+
+msgid "Service Parameters"
+msgstr ""
+
+msgid "Service Status"
+msgstr ""
+
+msgid "Set KMS host and activate immediately."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Start Service"
+msgstr ""
+
+msgid "Starting KMS Server..."
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Status unavailable"
+msgstr ""
+
+msgid "Stop Service"
+msgstr ""
+
+msgid "Stopped"
+msgstr ""
+
+msgid "Stopping KMS Server..."
+msgstr ""
+
+msgid "TCP IPv4 / IPv6"
+msgstr ""
+
+msgid "Unable to query service status. Retrying automatically."
+msgstr ""
+
+msgid "Unable to read activation log."
+msgstr ""
+
+msgid "WAN Access"
+msgstr ""
+
+msgid "WAN access allowed"
+msgstr ""
+
+msgid "WAN access blocked"
+msgstr ""
+
+msgid "Windows"
+msgstr ""
+
+msgid "WAN access disabled."
+msgstr ""
+
+msgid "WAN access enabled."
+msgstr ""
+
+msgid "_vlmcs._tcp.lan"
+msgstr ""

@@ -1,85 +1,48 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
-"Project-Id-Version: PACKAGE VERSION\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:53
-msgid "Allow automatic activation"
-msgstr "允许自动激活客户端"
+msgid "%d lines"
+msgstr "%d 行"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:54
-msgid "Allow connection from Internet"
-msgstr "允许来自互联网的连接"
+msgid "Action failed: %s"
+msgstr "操作失败：%s"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:44
-msgid "Collecting data…"
-msgstr "正在收集数据中..."
+msgid "Activate"
+msgstr "激活"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:50
-msgid "Configuration File"
-msgstr "配置文件"
+msgid "Activation Commands"
+msgstr "激活命令"
 
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:50
-msgid "Edit the content of the /etc/vlmcsd.ini file."
-msgstr "编辑 /etc/vlmcsd.ini 文件的内容。"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:52
-msgid "Enable KMS Server"
-msgstr "启用 KMS服务器"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:49
-msgid "General Settings"
-msgstr "常规设置"
-
-#: applications/luci-app-vlmcsd/root/usr/share/rpcd/acl.d/luci-app-vlmcsd.json:3
-msgid "Grant UCI access for luci-app-vlmcsd"
-msgstr "授予 luci-app-vlmcsd 访问 UCI 的权限"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:24
-msgid "NOT RUNNING"
-msgstr "未运行"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:24
-msgid "RUNNING"
-msgstr "运行中"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:58
-msgid ""
-"This is the content of the file '/etc/vlmcsd.ini', you can edit it here, "
-"usually no modification is needed."
-msgstr "这是 /etc/vlmcsd.ini 文件的内容，您可以在此进行编辑，通常无需修改。"
-
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:23
-#: applications/luci-app-vlmcsd/htdocs/luci-static/resources/view/vlmcsd.js:30
-#: applications/luci-app-vlmcsd/root/usr/share/luci/menu.d/luci-app-vlmcsd.json:3
-msgid "KMS Server"
-msgstr "KMS服务器"
-
-msgid "Automatically add DNS SRV record to dnsmasq."
-msgstr "自动向 dnsmasq 添加 DNS SRV 记录。"
-
-msgid "Advanced Settings"
-msgstr "高级设置"
+msgid "Activation Interval"
+msgstr "激活检查间隔"
 
 msgid "Activation Log"
 msgstr "激活日志"
 
-msgid "Listen Port"
-msgstr "监听端口"
+msgid "Activation log cleared."
+msgstr "激活日志已清空。"
 
-msgid "Language / Region (LCID)"
-msgstr "语言区域 (LCID)"
+msgid "Active"
+msgstr "监听中"
 
-msgid "Set the culture language for generated ePIDs."
-msgstr "设置生成的 ePID 所属的国家/地区语言。"
+msgid "Allow TCP connections from the WAN interface."
+msgstr "允许来自 WAN 接口的 TCP 连接。"
 
-msgid "English - US (1033)"
-msgstr "英语 - 美国 (1033)"
+msgid "Auto-Activation"
+msgstr "自动激活"
+
+msgid "Bottom"
+msgstr "置底"
+
+msgid "Check Office activation status."
+msgstr "查看 Office 当前激活状态。"
+
+msgid "Check license status and expiration."
+msgstr "查看系统授权状态与到期时间。"
 
 msgid "Chinese - Simplified (2052)"
 msgstr "中文 - 简体 (2052)"
@@ -87,39 +50,233 @@ msgstr "中文 - 简体 (2052)"
 msgid "Chinese - Traditional (1028)"
 msgstr "中文 - 繁体 (1028)"
 
+msgid "Clear Log"
+msgstr "清空日志"
+
+msgid "Copied to clipboard."
+msgstr "已复制到剪贴板。"
+
+msgid "Copy Command"
+msgstr "复制命令"
+
+msgid "Copy failed. Please copy manually."
+msgstr "复制失败，请手动复制。"
+
+msgid "DNS SRV published"
+msgstr "已发布 DNS SRV 记录"
+
+msgid "Disable"
+msgstr "关闭"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Disabling WAN access..."
+msgstr "正在关闭外网访问..."
+
+msgid "Enable"
+msgstr "开启"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "Enabling WAN access..."
+msgstr "正在开启外网访问..."
+
+msgid "English - US (1033)"
+msgstr "英语 - 美国 (1033)"
+
+msgid "Expected a positive duration such as 2h or 120m."
+msgstr "请输入有效时长，例如 2h 或 120m。"
+
+msgid "Expected a positive duration such as 7d or 168h."
+msgstr "请输入有效时长，例如 7d 或 168h。"
+
+msgid "Exposed"
+msgstr "已开放"
+
+msgid "Failed to clear log: %s"
+msgstr "清空日志失败：%s"
+
+msgid "Failed to read log: %s"
+msgstr "读取日志失败：%s"
+
+msgid "Filter log..."
+msgstr "筛选日志..."
+
+msgid "Firewall rule"
+msgstr "防火墙规则"
+
+msgid "Grant UCI and log access for luci-app-vlmcsd"
+msgstr "授予 luci-app-vlmcsd 访问 UCI 和日志的权限"
+
+msgid "Inactive"
+msgstr "未监听"
+
+msgid "KMS Server"
+msgstr "KMS 服务器"
+
+msgid "KMS Server is enabled but not running."
+msgstr "KMS 服务器已启用但未运行。"
+
+msgid "KMS Server is running on port %s with WAN access enabled."
+msgstr "KMS 服务器正在端口 %s 运行，且已允许外网访问。"
+
+msgid "KMS Server is running on port %s."
+msgstr "KMS 服务器正在端口 %s 运行。"
+
+msgid "KMS Server is stopped."
+msgstr "KMS 服务器已停止。"
+
+msgid "KMS Server restarted."
+msgstr "KMS 服务器已重启。"
+
+msgid "KMS Server started."
+msgstr "KMS 服务器已启动。"
+
+msgid "KMS Server stopped."
+msgstr "KMS 服务器已停止。"
+
+msgid "Key Management Service activation server."
+msgstr "密钥管理服务激活服务器。"
+
+msgid "LAN only"
+msgstr "仅限局域网"
+
+msgid "Listen Port"
+msgstr "监听端口"
+
+msgid "Listener port, LAN auto-activation, and firewall exposure."
+msgstr "配置监听端口、局域网自动激活与防火墙访问策略。"
+
+msgid "Locale (LCID)"
+msgstr "语言区域 (LCID)"
+
+msgid "Locale identifier for generated ePID values."
+msgstr "生成的 ePID 所使用的区域标识。"
+
+msgid "Locate Office path and activate automatically."
+msgstr "自动定位安装目录并执行激活。"
+
+msgid "Manual client setup"
+msgstr "需手动指定服务器"
+
 msgid "Max Workers"
 msgstr "最大并发数"
 
-msgid "Maximum number of concurrent workers."
-msgstr "最大并发工作线程数量。"
+msgid "Maximum concurrent worker processes."
+msgstr "最大并发工作进程数。"
 
-msgid "Activation Interval"
-msgstr "激活检查间隔"
-
-msgid "How often unactivated clients should retry."
-msgstr "未激活的客户端重试请求的间隔时间。"
-
-msgid "Renewal Interval"
-msgstr "续期时间间隔"
-
-msgid "How often activated clients should renew."
-msgstr "已激活的客户端进行续期的间隔时间。"
-
-msgid "Enable Logging"
-msgstr "启用日志记录"
-
-msgid "Write activation logs to /var/log/vlmcsd.log"
-msgstr "将 KMS 激活日志保存到 /var/log/vlmcsd.log"
-
-msgid "Verbose Log"
-msgstr "输出详细日志"
-
-msgid "Include detailed activation information in logs."
-msgstr "在日志中包含更详细的激活交互信息。"
+msgid "Network & Access"
+msgstr "网络与访问"
 
 msgid "No log data available."
 msgstr "暂无日志数据。"
 
-msgid "Clear Log"
-msgstr "清空日志"
+msgid "No matching log entries."
+msgstr "无匹配的日志条目。"
 
+msgid "Overview"
+msgstr "概览"
+
+msgid "Office"
+msgstr "Office"
+
+msgid "Port: %s"
+msgstr "端口：%s"
+
+msgid "Protocol locale, concurrency, and client retry intervals."
+msgstr "配置协议区域标识、并发数与客户端重试周期。"
+
+msgid "Publish _vlmcs._tcp.lan SRV record via dnsmasq."
+msgstr "通过 dnsmasq 发布 _vlmcs._tcp.lan SRV 记录。"
+
+msgid "Range: 1-65535. Default: 1688."
+msgstr "范围：1-65535，默认：1688。"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Renewal Interval"
+msgstr "续期间隔"
+
+msgid "Renewal interval for activated clients, e.g. 7d."
+msgstr "已激活客户端的续期周期，例如 7d。"
+
+msgid "Restart"
+msgstr "重启"
+
+msgid "Restarting KMS Server..."
+msgstr "正在重启 KMS 服务器..."
+
+msgid "Retry interval for unactivated clients, e.g. 2h."
+msgstr "未激活客户端的重试周期，例如 2h。"
+
+msgid "Run in Admin CMD"
+msgstr "管理员 CMD 运行"
+
+msgid "Running"
+msgstr "运行中"
+
+msgid "Service Parameters"
+msgstr "服务参数"
+
+msgid "Service Status"
+msgstr "服务状态"
+
+msgid "Set KMS host and activate immediately."
+msgstr "设置 KMS 服务器并立即激活。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Start Service"
+msgstr "启动服务"
+
+msgid "Starting KMS Server..."
+msgstr "正在启动 KMS 服务器..."
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Status unavailable"
+msgstr "状态不可用"
+
+msgid "Stop Service"
+msgstr "停止服务"
+
+msgid "Stopped"
+msgstr "已停止"
+
+msgid "Stopping KMS Server..."
+msgstr "正在停止 KMS 服务器..."
+
+msgid "TCP IPv4 / IPv6"
+msgstr "TCP IPv4 / IPv6"
+
+msgid "Unable to query service status. Retrying automatically."
+msgstr "无法查询服务状态，正在自动重试。"
+
+msgid "Unable to read activation log."
+msgstr "无法读取激活日志。"
+
+msgid "WAN Access"
+msgstr "外网访问"
+
+msgid "WAN access allowed"
+msgstr "允许外网访问"
+
+msgid "WAN access blocked"
+msgstr "已禁止外网访问"
+
+msgid "Windows"
+msgstr "Windows"
+
+msgid "WAN access disabled."
+msgstr "已关闭外网访问。"
+
+msgid "WAN access enabled."
+msgstr "已开启外网访问。"
+
+msgid "_vlmcs._tcp.lan"
+msgstr "_vlmcs._tcp.lan"
